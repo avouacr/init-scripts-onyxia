@@ -8,10 +8,11 @@ CLAUDE_CONFIG_FILE="$HOME/.claude.json"
 [ -s "$CLAUDE_CONFIG_FILE" ] || echo '{}' > "$CLAUDE_CONFIG_FILE"
 
 tmp="$(mktemp)"
-jq --arg home "$HOME" '
-  .hasCompletedOnboarding = true
+jq '
+  env.HOME as $h
+  | .hasCompletedOnboarding = true
   | .projects = (.projects // {})
-  | .projects[$home] = ((.projects[$home] // {}) + {hasTrustDialogAccepted: true})
+  | .projects[$h] = ((.projects[$h] // {}) + {hasTrustDialogAccepted: true})
 ' "$CLAUDE_CONFIG_FILE" > "$tmp" && mv "$tmp" "$CLAUDE_CONFIG_FILE"
 
 # Inject user settings
