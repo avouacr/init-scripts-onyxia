@@ -1,0 +1,9 @@
+theme = "auto"
+default_approval_policy = "smart-approve"
+
+[tools.bash]
+denylist = [
+  "git add",
+  "git commit",
+  "git push"
+]
