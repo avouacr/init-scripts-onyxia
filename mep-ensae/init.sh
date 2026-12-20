@@ -3,7 +3,7 @@ set -e
 
 # Install and configure Vibe
 git clone https://github.com/avouacr/init-scripts-onyxia.git
-./init-scripts-onyxia/vibe/install-vibe-cli.sh
+./init-scripts-onyxia/mistral/install-vibe-cli.sh
 cp init-scripts-onyxia/mep-ensae/AGENTS.md .
 
 # Clone course repositories
