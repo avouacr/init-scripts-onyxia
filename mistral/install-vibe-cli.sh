@@ -15,7 +15,7 @@ cp "$(dirname "$0")/config.toml" "$VIBE_HOME/config.toml"
 
 # Install xclip to copy/paste from vibe
 
-apt update && apt install -y xclip
+sudo apt update && sudo apt install -y xclip
 
 # Fix permissions
 
