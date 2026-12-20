@@ -9,7 +9,7 @@ curl -LsSf https://mistral.ai/vibe/install.sh | bash
 
 VIBE_HOME="$HOME/.vibe"
 mkdir -p $VIBE_HOME
-cp ./config.toml $VIBE_HOME/config.toml
+cp "$(dirname "$0")/config.toml" "$VIBE_HOME/config.toml"
 
 # Fix permissions
 
