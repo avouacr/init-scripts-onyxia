@@ -7,7 +7,7 @@ git clone https://github.com/avouacr/init-scripts-onyxia.git
 cp init-scripts-onyxia/mep-ensae/AGENTS.md .
 
 # Temporary fix to map commits to proper GitHub account
-git config user.email "$MAIL"
+git config --global user.email "$MAIL"
 
 # Clone course repositories
 git clone https://github.com/ensae-reproductibilite/website.git
