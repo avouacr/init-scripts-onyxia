@@ -3,7 +3,7 @@ set -e
 
 # Install Vibe CLI
 
-echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc" && source "$HOME/.bashrc"
 curl -LsSf https://mistral.ai/vibe/install.sh | bash
 
 # Inject Vibe user settings
