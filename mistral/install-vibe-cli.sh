@@ -4,6 +4,7 @@ set -e
 # Install Vibe CLI
 
 curl -LsSf https://mistral.ai/vibe/install.sh | bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"
 
 # Inject Vibe user settings
 
