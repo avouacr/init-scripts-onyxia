@@ -1,5 +1,5 @@
 theme = "auto"
-default_approval_policy = "smart-approve"
+default_approval_policy = "auto-approve"
 
 [tools.bash]
 denylist = [
