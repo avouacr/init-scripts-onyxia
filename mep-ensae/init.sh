@@ -11,4 +11,3 @@ git clone https://github.com/ensae-reproductibilite/website.git
 git clone https://github.com/ensae-reproductibilite/application.git
 git clone https://github.com/ensae-reproductibilite/application-deployment.git
 git clone https://github.com/ensae-reproductibilite/application-correction-admin.git
-git clone https://github.com/ensae-reproductibilite/.github.git
