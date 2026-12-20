@@ -11,6 +11,10 @@ VIBE_HOME="$HOME/.vibe"
 mkdir -p $VIBE_HOME
 cp "$(dirname "$0")/config.toml" "$VIBE_HOME/config.toml"
 
+# Install xclip to copy/paste paste from vibe
+
+apt update && apt install xclip
+
 # Fix permissions
 
 chown -R onyxia:users "$VIBE_HOME"
