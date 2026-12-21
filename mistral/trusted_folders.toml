@@ -1,0 +1,4 @@
+trusted = [
+    "/home/onyxia/work",
+]
+untrusted = []
