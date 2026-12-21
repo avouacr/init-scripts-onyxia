@@ -14,6 +14,7 @@ mkdir -p "$VIBE_HOME"
 cp "$(dirname "$0")/config.toml" "$VIBE_HOME/config.toml"
 cp "$(dirname "$0")/trusted_folders.toml" "$VIBE_HOME/trusted_folders.toml"
 cp "$(dirname "$0")/AGENTS.md" "$VIBE_HOME/AGENTS.md"
+cp -R "$(dirname "$0")/skills/" "$VIBE_HOME/skills/"
 
 # Fix permissions
 
